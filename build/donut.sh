@@ -197,4 +197,4 @@ echo
 echo "Donate/Donut Wiki Central Notice Login: $MW_USER:$MW_PASSWORD"
 echo "Donate/Donut Wiki Central Notice URL: https://localhost:$DONUT_PORT/w/index.php?title=Special:UserLogin&returnto=Special:CentralNotice"
 echo
-echo "TestKitchen management URL: http://localhost:8086"
+echo "TestKitchen management URL: http://localhost:$TEST_KITCHEN_PORT"

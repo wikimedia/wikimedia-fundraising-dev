@@ -76,6 +76,7 @@ Application URLs
 - Donate/Donut Wiki URL: https://localhost:9010/w/index.php/Special:FundraiserLandingPage?uselang=en&country=US
 - Donate/Donut Wiki HTTP URL: http://localhost:9011/w/index.php/Special:FundraiserLandingPage?uselang=en&country=US
 - Donate/Donut Wiki Central Notice URL: http://localhost:9011/w/index.php?title=Special:UserLogin&returnto=Special:CentralNotice
+- Donate/Donut MediaWiki + Central Notice user/password: admin/adminpassword
 
 - E-mail Preference Center URL: https://localhost:9002/index.php/Special:EmailPreferences
 - Donor Portal URL: https://localhost:9002/index.php?title=Special:DonorPortal
@@ -86,6 +87,7 @@ Application URLs
 - Gr4vy Embed Form Proof-of-concept: http://localhost:/embedded-checkout.php
 - GR4VY Sandbox console URL: https://sandbox.wikimedia.gr4vy.app/
 
+- Test Kitchen management URL: http://localhost:8086
 
 Database Credentials
 ```shell 
